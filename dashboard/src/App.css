@@ -1,0 +1,203 @@
+/* =========================================================
+APP-SPECIFIC STYLES
+========================================================= */
+
+/* Prevent legacy CRA styles from affecting the application */
+
+.App {
+min-height: 100vh;
+width: 100%;
+text-align: left;
+}
+
+/* =========================================================
+CASE DRAWER
+========================================================= */
+
+.case-drawer {
+position: fixed;
+top: 0;
+right: 0;
+width: min(440px, 100vw);
+height: 100vh;
+padding: 24px;
+overflow-y: auto;
+z-index: 9999;
+background: var(--surface);
+color: var(--text);
+border-left: 1px solid var(--border);
+box-shadow: -12px 0 40px rgba(0, 0, 0, 0.18);
+}
+
+.case-drawer-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 16px;
+padding-bottom: 18px;
+border-bottom: 1px solid var(--border);
+}
+
+.case-drawer-header h2 {
+margin: 0;
+}
+
+.drawer-close-button {
+width: 36px;
+height: 36px;
+padding: 0;
+}
+
+.case-drawer-content {
+padding-top: 20px;
+}
+
+.drawer-info-row {
+display: flex;
+justify-content: space-between;
+gap: 20px;
+padding: 13px 0;
+border-bottom: 1px solid var(--border);
+}
+
+.drawer-info-row strong {
+color: var(--muted);
+}
+
+.drawer-info-row span {
+color: var(--text);
+text-align: right;
+word-break: break-word;
+}
+
+/* =========================================================
+CASE DETAILS
+========================================================= */
+
+.case-details {
+padding: 24px;
+margin-top: 14px;
+background: var(--surface);
+color: var(--text);
+border: 1px solid var(--border);
+border-radius: 16px;
+box-shadow: var(--shadow);
+}
+
+.case-details-header {
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+gap: 20px;
+padding-bottom: 20px;
+border-bottom: 1px solid var(--border);
+}
+
+.case-details-header h2 {
+margin: 6px 0;
+}
+
+.case-details-section {
+padding: 20px;
+margin-top: 18px;
+background: var(--surface-raised);
+border: 1px solid var(--border);
+border-radius: 14px;
+}
+
+.case-info-row {
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+gap: 20px;
+padding: 12px 0;
+border-bottom: 1px solid var(--border);
+}
+
+.case-info-row:last-child {
+border-bottom: 0;
+}
+
+.case-info-row strong {
+color: var(--muted);
+}
+
+.case-info-row span {
+color: var(--text);
+text-align: right;
+word-break: break-word;
+}
+
+/* =========================================================
+CASE ACTIONS
+========================================================= */
+
+.case-action-block {
+padding-top: 18px;
+margin-top: 20px;
+border-top: 1px solid var(--border);
+}
+
+.case-action-block label {
+display: block;
+margin-bottom: 8px;
+font-weight: 700;
+}
+
+.resolution-actions {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 10px;
+}
+
+.resolution-button {
+min-height: 44px;
+border: 0;
+color: white;
+font-weight: 700;
+}
+
+.resolution-button.fraud {
+background: #dc2626;
+}
+
+.resolution-button.legit {
+background: #16a34a;
+}
+
+.resolution-button.false-positive {
+background: #d97706;
+}
+
+.resolution-button.pending {
+background: #4f46e5;
+}
+
+/* =========================================================
+MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+.case-details {
+padding: 16px;
+}
+
+
+.case-details-section {
+    padding: 16px;
+}
+
+.case-info-row {
+    flex-direction: column;
+    gap: 4px;
+}
+
+.case-info-row span {
+    text-align: left;
+}
+
+.resolution-actions {
+    grid-template-columns: 1fr;
+}
+
+}

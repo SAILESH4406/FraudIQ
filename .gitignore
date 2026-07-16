@@ -1,0 +1,88 @@
+# =========================
+# PYTHON
+# =========================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+.venv/
+venv/
+env/
+ENV/
+
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# ENVIRONMENT & SECRETS
+# =========================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+
+# =========================
+# FRONTEND
+# =========================
+
+node_modules/
+frontend/node_modules/
+
+frontend/dist/
+frontend/build/
+
+# =========================
+# DATABASE
+# =========================
+
+data/
+mongo_data/
+mongodb_data/
+
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# LOGS
+# =========================
+
+*.log
+logs/
+
+# =========================
+# MACHINE LEARNING
+# =========================
+
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# TEMPORARY FILES
+# =========================
+
+*.tmp
+*.temp
