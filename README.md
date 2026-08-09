@@ -149,7 +149,7 @@ fraud_intelligence_system/
 ### Access Control & Monitoring
 - JWT authentication, bcrypt password hashing
 - Role-based access: Admin (full platform + model monitoring + retraining) vs. Analyst (dashboard, cases, profiles, analytics)
-- System health monitoring: Kafka status, MongoDB status, per-service health, model version, throughput
+- System health monitoring: Model Version
 
 ## Kafka Topics
 
