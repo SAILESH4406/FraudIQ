@@ -32,12 +32,12 @@ Every transaction — not just high-risk ones — becomes a reviewable case reco
 
 ## Tech Stack
 
-**Backend:** Python, FastAPI, JWT auth, PyMongo
-**Streaming:** Apache Kafka + Zookeeper
-**Database:** MongoDB
-**Machine Learning:** XGBoost, Isolation Forest, scikit-learn, pandas
-**Frontend:** React, Recharts, WebSockets
-**Infrastructure:** Docker Compose
+- **Backend:** Python, FastAPI, JWT auth, PyMongo
+- **Streaming:** Apache Kafka + Zookeeper
+- **Database:** MongoDB
+- **Machine Learning:** XGBoost, Isolation Forest, scikit-learn, pandas
+- **Frontend:** React, Recharts, WebSockets
+- **Infrastructure:** Docker Compose
 
 ## Project Structure
 
